@@ -111,6 +111,11 @@ class WC_PB_Variable_Bundles {
 			return false;
 		}
 
+		// Product Bundles is active, but stopped at its own WooCommerce version check.
+		if ( ! class_exists( 'WC_PB_Helpers' ) ) {
+			return false;
+		}
+
 		// Tell stores with an older Product Bundles that this is the last planned release.
 		add_action( 'admin_notices', array( __CLASS__, 'retirement_notice' ) );
 		add_action( 'wp_ajax_wc_pb_variation_bundles_dismiss_retirement_notice', array( __CLASS__, 'dismiss_retirement_notice' ) );

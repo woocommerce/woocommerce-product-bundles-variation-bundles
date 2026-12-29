@@ -49,6 +49,7 @@ This plugin requires the official [WooCommerce Product Bundles](https://woocomme
 * Important - Last planned release. Variation bundles are now built into Product Bundles 8.10.0.
 * Fix - Fixed a fatal error in the CSV export when a linked bundle was deleted.
 * Fix - Fixed a fatal error when a variation was linked to a product that is not a bundle. Such a variation can no longer be purchased.
+* Fix - Fixed a fatal error when Product Bundles is active, but does not support the installed version of WooCommerce.
 
 = 2.0.2 =
 * Fix - Fixed compatibility issue with Email Improvements.
