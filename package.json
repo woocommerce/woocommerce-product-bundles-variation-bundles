@@ -1,12 +1,12 @@
 {
-	"name": "woocommerce-product-bundles-bundle-variations'",
+	"name": "woocommerce-product-bundles-variation-bundles",
 	"title": "Product Bundles - Bundle Variations for WooCommerce",
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/woocommerce/woocommerce-product-bundles-bundle-variations.git"
+		"url": "https://github.com/woocommerce/woocommerce-product-bundles-variation-bundles.git"
 	},
 	"license": "GPL-3.0+",
-	"version": "2.0.2",
+	"version": "2.1.0",
 	"homepage": "https://woocommerce.com/products/product-bundles/",
 	"main": "Gruntfile.js",
 	"devDependencies": {
